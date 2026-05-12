@@ -140,9 +140,13 @@
 ## ✅ Step-03:  Create Sub-Domain (if needed):
 
 - After login search `Domains`
-![image.png](/docs-img/image-3.png)
+<img width="1908" height="941" alt="image" src="https://github.com/user-attachments/assets/4110163f-2dbd-4dba-a4e3-dba57ba995ba" />
+
 - From the `Domains` Page click to the `Create A New Domain` button.
+- <img width="1908" height="931" alt="image" src="https://github.com/user-attachments/assets/c079d951-dab5-4853-97c1-4c8ff3836041" />
+
 - Then create and submit
+<img width="1413" height="803" alt="image" src="https://github.com/user-attachments/assets/55bdeece-5476-43cc-95bf-fd775c60976d" />
 
     ```python
     #Ex: test.yourmaindomain.com
@@ -152,13 +156,15 @@
 ## ✅ Step-04:  Setup Application:
 
 - Go to `Setup Python App` page
-![image.png](/docs-img/image-4.png)
+- <img width="1906" height="995" alt="image" src="https://github.com/user-attachments/assets/bd3af5a8-d52a-4e53-b9d2-896dde203854" />
+
 - Click `Create Application` button
 - `Python Version:`  Select Python Version
 - `Application root:`  Enter project directory name. Where you upload your project files.
 - `Application URL:` Select the `Domain or Subdomain`
 - Then hit the `Create` button.
-![image.png](/docs-img/image-4.1.png)
+<img width="1918" height="917" alt="image" src="https://github.com/user-attachments/assets/1984e6f3-1ad4-427b-a7a3-062049e61c32" />
+
 
 📒[Go To Context](#context)
 
